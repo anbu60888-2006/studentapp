@@ -1,0 +1,88 @@
+.page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.page-title h2{
+    color:#1f2937;
+    font-size:30px;
+    font-weight:700;
+}
+
+.page-title p{
+    color:#6b7280;
+    margin-top:5px;
+}
+
+.add-btn{
+    background:#2563eb;
+    color:white;
+    padding:12px 22px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.add-btn:hover{
+    background:#1d4ed8;
+    color:white;
+}
+
+.table-card{
+    background:white;
+    border-radius:16px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.table{
+    margin-bottom:0;
+}
+
+.table thead{
+    background:#f3f4f6;
+}
+
+.table th{
+    color:#374151;
+    font-weight:700;
+    border:none;
+    padding:16px;
+}
+
+.table td{
+    padding:16px;
+    vertical-align:middle;
+}
+
+.table tbody tr:hover{
+    background:#f9fafb;
+}
+
+.edit-btn{
+    background:#3b82f6;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:8px;
+    margin-right:8px;
+}
+
+.edit-btn:hover{
+    background:#2563eb;
+}
+
+.delete-btn{
+    background:#ef4444;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:8px;
+}
+
+.delete-btn:hover{
+    background:#dc2626;
+}

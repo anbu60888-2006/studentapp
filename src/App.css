@@ -1,0 +1,116 @@
+/* Background */
+body {
+  background-color: #f4f7fc;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: #1f2937 !important;
+}
+
+.navbar-brand {
+  color: white !important;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.nav-link {
+  color: #d1d5db !important;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: white !important;
+}
+
+/* Headings */
+h1,
+h2 {
+  color: #1f2937;
+  font-weight: bold;
+}
+
+/* Table */
+.table {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.table thead {
+  background: #1f2937;
+  color: white;
+}
+
+.table th,
+.table td {
+  vertical-align: middle;
+  padding: 14px;
+}
+
+.table tbody tr:hover {
+  background: #f1f5f9;
+}
+
+/* Buttons */
+
+.btn-primary {
+  background: #2563eb;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.btn-success {
+  background: #2563eb;
+  border: none;
+}
+
+.btn-success:hover {
+  background: #1d4ed8;
+}
+
+.btn-warning {
+  background: #475569;
+  color: white;
+  border: none;
+}
+
+.btn-warning:hover {
+  background: #334155;
+  color: white;
+}
+
+.btn-danger {
+  background: #dc2626;
+  border: none;
+}
+
+.btn-danger:hover {
+  background: #b91c1c;
+}
+
+/* Forms */
+
+.form-control {
+  border-radius: 8px;
+  height: 45px;
+}
+
+.form-control:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37,99,235,.3);
+}
+
+/* Cards */
+
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
